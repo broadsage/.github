@@ -7,7 +7,7 @@
 
 ## Broadsage — The Enterprise Open Source Company
 
-<img src="assets/snyk-developer.png" align="right" width="260" alt="Snyk Badge">
+<img src="assets/snyk-developer-round.png" align="right" width="200" alt="Snyk Badge">
 
 At Broadsage, we drive the **Technology & Product Enablement (TPE)** initiative, powering both our public **open-source** and enterprise **inner-source** ecosystems. We build, contribute to, and support foundational projects across key domains including **Software Supply Chain Security**, **Cloud Native Security**, **Observability**, **AI Engineering**, and **Cloud Native Development**.
 

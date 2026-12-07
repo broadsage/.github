@@ -1,93 +1,69 @@
-![Broadsage Collaboration Image](https://github.com/broadsage/branding/blob/main/banners/github-welcome.png)
+# Broadsage
+
+**Broad Vision, Sage Guidance — Open to Everyone.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Broadsage-181717?style=flat-square&logo=github)](https://github.com/broadsage)
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](../LICENSE)
-[![Secured by Snyk](https://img.shields.io/badge/Secured%20By-Snyk%20Enterprise-4C4A73?style=flat-square&logo=snyk)](https://snyk.io)
+[![Brand Guidelines](https://img.shields.io/badge/Brand-Guidelines-E11D48?style=flat-square)](https://brand.broadsage.com)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg?style=flat-square)](../LICENSE)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Broadsage-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/company/broadsage)
 
-## Broadsage — The Enterprise Open Source Company
+Broadsage is an enterprise open-source software company delivering production applications, managed cloud platforms, and agentic engineering tools under a singular, cohesive identity.
 
-<img src="assets/snyk-developer-round.png" align="right" width="200" alt="Snyk Badge">
+Our core technologies are built in the open, free to run, and designed for community contribution. For enterprises, we provide hardened distributions, managed services, and long-term support across **Software Supply Chain Security**, **Cloud Native Security**, **Observability**, **AI Engineering**, and **Developer Platform Engineering**.
 
-At Broadsage, we drive the **Developer Platform Engineering (DPE)** initiative, powering both our public **open-source** and enterprise **inner-source** ecosystems. We build, contribute to, and support foundational projects across key domains including **Software Supply Chain Security**, **Cloud Native Security**, **Observability**, **AI Engineering**, and **Cloud Native Development**.
+---
 
-Our core technologies are fully open source — built in the open, free to run, and designed for community contribution. For enterprises, we offer hardened distributions, managed services, and long-term support.
+## Project Classification
 
-## Our Mission
+Every repository in this organization is categorized by its lifecycle stage and support level:
 
-Our mission is to transform how enterprises build, deploy, and maintain secure containerized applications. We believe security shouldn't slow down innovation or drain budgets. By integrating security directly into the development lifecycle, we help organizations:
-
-* 🚀 **Ship Faster** - 3x to 5x faster releases by eliminating security bottlenecks.
-* 💰 **Save More** - 40% to 60% lower infrastructure costs through optimized images.
-* 🔒 **Reduce Risk** - 95% CVE reduction with fortress-grade hardening.
-  
-### Project Classification System
-
-This organization houses many of the Open Source projects we develop and maintain for the community. Each project is categorized with clear labels:
-
-| Class | Upstream Release Model | Commercial Enterprise SLA |
+| Class | Upstream Release Model | Enterprise Support |
 | :--- | :--- | :--- |
-| ![Official](https://img.shields.io/badge/project-Official-green.svg?colorA=303033&colorB=ff8a2c&label=Broadsage&style=flat-square) | Production releases (SemVer stable) | 24/7 Severity-1 Helpdesk & Long-Term Support (LTS) |
-| ![Community](https://img.shields.io/badge/project-Community-green.svg?colorA=303033&colorB=28B8A0&label=Broadsage&style=flat-square) | Collaborative plugins & contributions | Best-effort community forum assistance |
-| ![Incubator](https://img.shields.io/badge/project-Incubator-green.svg?colorA=303033&colorB=c3cf00&label=Broadsage&style=flat-square) | R&D prototypes and experimental code | Unsupported (no production guarantees) |
-| ![Obsolete](https://img.shields.io/badge/project-Obsolete-green.svg?colorA=303033&colorB=D1D1D2&label=Broadsage&style=flat-square) | Legacy codebases and retired features | Expired (historical archives only) |
+| ![Official](https://img.shields.io/badge/Broadsage-Official-E11D48?style=flat-square) | Production releases (SemVer stable) | 24/7 Severity-1 Helpdesk & Long-Term Support (LTS) |
+| ![Community](https://img.shields.io/badge/Broadsage-Community-28B8A0?style=flat-square) | Collaborative plugins & contributions | Best-effort community forum assistance |
+| ![Incubator](https://img.shields.io/badge/Broadsage-Incubator-C3CF00?style=flat-square) | R&D prototypes and experimental code | Unsupported (no production guarantees) |
+| ![Obsolete](https://img.shields.io/badge/Broadsage-Obsolete-71717A?style=flat-square) | Legacy codebases and retired features | Expired (historical archives only) |
 
-### Open Source Commitment & Partnership 💼
+---
 
-Broadsage is built on the power of community-driven innovation. We actively sponsor and contribute to the broader open-source ecosystem through:
+## Open Source & Enterprise
 
-* 💳 **Financial Sponsorships** to foundational community projects.
-* 📄 **License Grants** promoting open collaboration.
-* 🤝 **Cross-Community Collaboration** with major open-source bodies.
-* 🎓 **Developer Enablement Programs** providing education and mentoring.
+- **No Vendor Lock-In**: Built on open standards and permissive licensing for full portability.
+- **Enterprise-Grade Quality**: SLA-backed support, security compliance, and structured lifecycle management.
+- **Community Ecosystem**: Active sponsorship, cross-community collaboration, and developer enablement.
 
-By partnering with Broadsage, organizations get the best of both worlds:
-* **No Vendor Lock-In**: Cost-effective, flexible solutions built on community standards.
-* **Enterprise-Grade Quality**: SLA-based support, security compliance, and robust lifecycle management.
-* **Specialized Expertise**: Dedicated teams and focused organizations for different technology domains.
-* **Global Community Network**: A vibrant ecosystem of developers, contributors, and adopters.
-
-### Getting Started 🚀
-
-Join our open-source ecosystem — explore innovative solutions, experiment with cutting-edge tools, ask questions boldly, and contribute meaningfully.
-
-**🏢 Exploring core products?** You're in the perfect place! Browse our repositories and discover our flagship projects below.
+---
 
 <details>
-<summary><b>Community Guidelines & Code Of Conduct</b></summary>
-<br>
+<summary><strong>Community Guidelines &amp; Code of Conduct</strong></summary>
 
-This code of conduct outlines our expectations for all those who participate in our open source projects and communities, as well as the consequences for unacceptable behaviour. We invite all those who participate to help us create safe and positive experiences for everyone. Communities mirror the societies in which they exist and positive action is essential to counteract the many forms of inequality and abuses of power that exist in society. 
+This Code of Conduct outlines our expectations for all participants in Broadsage open-source projects and communities, as well as the consequences for unacceptable behaviour.
 
-#### Expected Community Behavior
-The following behaviours are expected and requested of all community members:
+### Expected Behavior
 
-* Participate in an authentic and active way. In doing so, you contribute to the health and longevity of this community.
-* Exercise consideration, respect, and empathy in your speech and actions. Remember, we have all been through different stages of learning when adopting technologies.
-* Refrain from demeaning, discriminatory, or harassing behaviour and speech.
-* Disagreements on things are fine; argumentative behaviour or trolling are not.
+- Participate in an authentic, constructive, and active way.
+- Exercise consideration, respect, and empathy in speech and actions.
+- Refrain from demeaning, discriminatory, or harassing behaviour.
+- Keep technical disagreements respectful and focused on ideas, not individuals.
 
-#### Unacceptable Community Behavior
+### Unacceptable Behavior
 
-* Do not perform threats of violence or use violent language directed against another person.
-* Do not make jokes of a sexist, racist, homophobic, transphobic, ableist, or otherwise discriminatory nature, or use language of this nature.
-* Do not post or display sexually explicit or violent material.
-* Do not post or threaten to post other people's personally identifying information ("doxing").
-* Do not make personal insults, particularly those related to gender, sexual orientation, race, religion, or disability.
-* Do not engage in sexual attention. This includes sexualised comments or jokes and sexual advances.
-* Do not advocate for, or encourage, any of the above behaviour.
+- Threats of violence or violent language directed against another person.
+- Sexist, racist, homophobic, transphobic, ableist, or otherwise discriminatory jokes or language.
+- Posting or displaying sexually explicit or violent material.
+- Posting or threatening to post other people's personally identifying information (doxing).
+- Personal insults, particularly related to gender, sexual orientation, race, religion, or disability.
+- Unwelcome sexual attention, comments, or advances.
+- Advocating for or encouraging any of the above behaviour.
 
-Please take into account that online communities bring together people from many different cultures and backgrounds. It's important to understand that sometimes the combination of cultural differences and online interaction can lead to misunderstandings. That is why having empathy is very important.
+### Reporting Issues
 
-#### Reporting Issues
+If someone is acting inappropriately or violating this Code of Conduct, please contact **conduct@broadsage.com**.
 
-If someone is acting inappropriately or violating this Code of Conduct in any shape or form, and they are not receptive to your feedback or you prefer not to confront them, please reach out to Broadsage via conduct@broadsage.com.
+### Consequences
 
-#### Consequences of Unacceptable Behaviour
+Unacceptable behaviour will not be tolerated. Anyone asked to stop is expected to comply immediately. Broadsage and community organisers may take any action deemed appropriate, up to and including a temporary ban or permanent expulsion without warning.
 
-Unacceptable behaviour from any community member will not be tolerated. Anyone asked to stop unacceptable behaviour is expected to comply immediately. If a community member engages in unacceptable behaviour, Broadsage and/or community organisers may take any action they deem appropriate, up to and including a temporary ban or permanent expulsion from the community without warning.
-
-##### License and attribution
-The license is based off of The Citizen Code of Conduct is distributed by Stumptown Syndicate under a Creative Commons Attribution-ShareAlike license.
+*Adapted from the Citizen Code of Conduct (Stumptown Syndicate) under CC BY-SA.*
 
 </details>
